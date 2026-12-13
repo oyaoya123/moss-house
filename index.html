@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>SPOT HOUSE — Chahoua</title>
+<title>MOSS HOUSE — Chahoua</title>
 <meta name="claude:search" content="極簡編輯風格的個人魔物守宮（Mniarogekko chahoua）販售網站：深色首頁大圖、米白底、大字無襯線標題與細線版面。列出在售個體的編號、產地與特徵、性別、狀態、價格、父母編號與最近體重，點開看照片與詳細資料，附公告、購買方式與 IG 聯絡。">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;700;800&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
@@ -35,7 +35,7 @@ nav a{text-decoration:none;padding:6px 0;border-bottom:1px solid transparent}
 nav a:hover{border-color:currentColor}
 </style>
 <header><div class="wrap">
-  <a class="logo" href="#top">SPOT HOUSE</a>
+  <a class="logo" href="#top">MOSS HOUSE</a>
   <nav class="sm"><a href="#top">Home</a><a href="#collection">Collection</a><a href="#notice">公告</a><a href="#how">購買方式</a><a href="#contact">Contact</a></nav>
 </div></header>
 
@@ -54,7 +54,7 @@ nav a:hover{border-color:currentColor}
   <div class="wrap">
     <p class="sm">Mniarogekko chahoua / Home bred in Taichung</p>
     <div>
-      <h1>SPOT<br>HOUSE</h1>
+      <h1>MOSS<br>HOUSE</h1>
       <p>魔物守宮 · 自家繁殖 · 親手餵大</p>
       <a class="arrow sm" href="#collection">Explore collection <span>↗</span></a>
     </div>
@@ -128,7 +128,7 @@ dl.kv dt{color:var(--mute)}dl.kv dd{margin:0}
 @media(max-width:700px){.dbody{padding:32px 20px 60px}}
 </style>
 <dialog id="dlg" aria-labelledby="dTitle">
-  <div class="dtop"><div class="wrap sm"><button id="dX">← Collection</button><span>SPOT HOUSE</span></div></div>
+  <div class="dtop"><div class="wrap sm"><button id="dX">← Collection</button><span>MOSS HOUSE</span></div></div>
   <div class="dbody" id="dBody"></div>
 </dialog>
 
@@ -166,10 +166,10 @@ dl.kv dt{color:var(--mute)}dl.kv dd{margin:0}
 footer{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;border-top:1px solid #2a2c29;margin-top:80px;padding-top:20px;color:#8d8a82}
 </style>
 <section id="contact"><div class="wrap">
-  <h2>SPOT HOUSE</h2>
+  <h2>MOSS HOUSE</h2>
   <p>關於守宮、產地或飼養上的任何問題，歡迎透過 Instagram 或 LINE 與我聯繫。</p>
   <div class="cl sm" id="links"></div>
-  <footer class="sm"><span>© <span id="yr"></span> Spot House</span><span>Chahoua · Taichung</span></footer>
+  <footer class="sm"><span>© <span id="yr"></span> Moss House</span><span>Chahoua · Taichung</span></footer>
 </div></section>
 
 <script>
@@ -183,12 +183,12 @@ const NOTICE = { /* 不需要公告就把 show 改成 false */
 /* status：sale 出售中 / held 已預訂 / sold 已售出；sale 欄位是特價（沒有就刪掉）
    photos 填圖片檔名，第一張當封面 */
 const GECKOS = [
-  {id:'SH-01', morph:'Pine Island 松島 · 紅底苔紋', sex:'Male', hatch:'2026-04-18', weight:'24.5 g', wDate:'2026.12.10', price:28000, sale:23800, status:'sale', dad:'SH-M02', mom:'SH-F05', note:'紅褐底色帶綠苔斑，果泥與蟋蟀都吃得很穩。', photos:[]},
-  {id:'SH-02', morph:'Mainland 本島 · 綠苔', sex:'Female', hatch:'2026-05-02', weight:'21 g', wDate:'2026.12.10', price:22000, sale:18700, status:'sale', dad:'SH-M01', mom:'SH-F03', note:'綠色苔紋明顯，個性穩定好上手。', photos:[]},
-  {id:'SH-03', morph:'Pine Island 松島 · 灰白苔紋', sex:'Male', hatch:'2026-03-26', weight:'31 g', wDate:'2026.12.08', price:32000, status:'held', dad:'SH-M03', mom:'SH-F01', note:'灰白底帶細緻苔紋，體型紮實。', photos:[]},
-  {id:'SH-04', morph:'Mainland 本島 · 紅底', sex:'Unsexed', hatch:'2026-08-14', weight:'9.5 g', wDate:'2026.12.11', price:16000, sale:13600, status:'sale', dad:'SH-M04', mom:'SH-F02', note:'寶寶期，顏色還在變化中，進食穩定。', photos:[]},
-  {id:'SH-05', morph:'Pine Island 松島 · 高綠', sex:'Female', hatch:'2025-11-30', weight:'48 g', wDate:'2026.12.09', price:38000, status:'sale', dad:'—', mom:'—', note:'亞成體，綠色覆蓋面積大。', photos:[]},
-  {id:'SH-06', morph:'Mainland 本島 · 褐苔', sex:'Male', hatch:'2025-10-22', weight:'52 g', wDate:'2026.12.05', price:18000, status:'sold', dad:'SH-M01', mom:'SH-F04', note:'經典褐色苔紋。', photos:[]}
+  {id:'MH-01', morph:'Pine Island 松島 · 紅底苔紋', sex:'Male', hatch:'2026-04-18', weight:'24.5 g', wDate:'2026.12.10', price:28000, sale:23800, status:'sale', dad:'MH-M02', mom:'MH-F05', note:'紅褐底色帶綠苔斑，果泥與蟋蟀都吃得很穩。', photos:[]},
+  {id:'MH-02', morph:'Mainland 本島 · 綠苔', sex:'Female', hatch:'2026-05-02', weight:'21 g', wDate:'2026.12.10', price:22000, sale:18700, status:'sale', dad:'MH-M01', mom:'MH-F03', note:'綠色苔紋明顯，個性穩定好上手。', photos:[]},
+  {id:'MH-03', morph:'Pine Island 松島 · 灰白苔紋', sex:'Male', hatch:'2026-03-26', weight:'31 g', wDate:'2026.12.08', price:32000, status:'held', dad:'MH-M03', mom:'MH-F01', note:'灰白底帶細緻苔紋，體型紮實。', photos:[]},
+  {id:'MH-04', morph:'Mainland 本島 · 紅底', sex:'Unsexed', hatch:'2026-08-14', weight:'9.5 g', wDate:'2026.12.11', price:16000, sale:13600, status:'sale', dad:'MH-M04', mom:'MH-F02', note:'寶寶期，顏色還在變化中，進食穩定。', photos:[]},
+  {id:'MH-05', morph:'Pine Island 松島 · 高綠', sex:'Female', hatch:'2025-11-30', weight:'48 g', wDate:'2026.12.09', price:38000, status:'sale', dad:'—', mom:'—', note:'亞成體，綠色覆蓋面積大。', photos:[]},
+  {id:'MH-06', morph:'Mainland 本島 · 褐苔', sex:'Male', hatch:'2025-10-22', weight:'52 g', wDate:'2026.12.05', price:18000, status:'sold', dad:'MH-M01', mom:'MH-F04', note:'經典褐色苔紋。', photos:[]}
 ];
 /* ===================================== */
 
